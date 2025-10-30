@@ -1,0 +1,57 @@
+.App {
+  text-align: center;
+}
+
+.board {
+  display: flex;
+  justify-content: space-around;
+}
+
+.stage {
+  width: 200px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin: 10px;
+}
+
+.tasks {
+  min-height: 100px;
+}
+
+.task {
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  padding: 10px;
+  margin: 5px 0;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease; /* Smooth transition */
+}
+
+.task:hover {
+  background-color: #f0f0f0;
+}
+
+.task.dragging {
+  opacity: 0.5;
+}
+
+/* Animation for task movement */
+.task-enter {
+  opacity: 0;
+}
+
+.task-enter-active {
+  opacity: 1;
+  transition: opacity 300ms ease-in;
+}
+
+.task-exit {
+  opacity: 1;
+}
+
+.task-exit-active {
+  opacity: 0;
+  transition: opacity 300ms ease-out;
+}
